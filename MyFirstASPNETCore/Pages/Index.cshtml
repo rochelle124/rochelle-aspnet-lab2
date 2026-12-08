@@ -1,0 +1,74 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<style>
+    body {
+        background-color: #eaf5ec; /* Soft Light Green Background */
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .main-content {
+        background-color: #ffffff; /* Crisp White Card */
+        border: 3px solid #4f8a5b; /* Fresh Green Border */
+        border-radius: 12px;
+        max-width: 750px;
+        margin: 40px auto;
+        padding: 35px 40px;
+        text-align: center;
+        box-shadow: 0 6px 16px rgba(79, 138, 91, 0.14);
+    }
+
+    .main-content h1 {
+        color: #2e6b3e; /* Deep Forest Green Heading */
+        font-size: 38px;
+        margin-bottom: 22px;
+        font-weight: 700;
+    }
+
+    .main-content p {
+        color: #264630; /* Dark Leaf Green Text */
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 14px;
+    }
+
+    .main-content strong {
+        color: #3b7a4b;
+    }
+
+    .info-btn {
+        background-color: #4f8a5b; /* Light-Medium Green Button */
+        color: #ffffff; /* White Text */
+        font-size: 18px;
+        padding: 12px 28px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 15px;
+        transition: background-color 0.2s ease;
+    }
+
+    .info-btn:hover {
+        background-color: #386b43; /* Deeper Green on Hover */
+    }
+</style>
+
+<div class="main-content">
+    <h1>About Me</h1>
+
+    <p><strong>Name:</strong> TAC-AN, ROCHELLE CATE</p>
+    <p><strong>Course and Year Level:</strong> BSIT - 3RD YEAR</p>
+    <p><strong>School:</strong> WEST PRIME HORIZON INSTITUTE INC.</p>
+    <p>
+        <strong>Description:</strong><br />
+        I am a dedicated BSIT 3rd Year student at West Prime Horizon Institute Inc.
+        I love watching Thai movies, I also enjoy travelling to different places with my family.
+    </p>
+
+    <button type="button" class="info-btn" onclick="alert('Hello! Welcome to my ASP.NET Core Web Application!');">
+        Show My Information
+    </button>
+</div>
